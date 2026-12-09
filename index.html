@@ -81,6 +81,7 @@
       .card h2::before { color: var(--green); content: "> "; }
       .card p { margin: 0; color: var(--muted); font-size: 14px; }
       .funding { grid-column: 1 / -1; border-color: #215332; }
+      .bug-bounty { grid-column: 1 / -1; }
       .funding-label {
         margin-bottom: 10px !important;
         color: var(--green-soft) !important;
@@ -138,7 +139,7 @@
       }
       @media (max-width: 640px) {
         .cards { grid-template-columns: 1fr; }
-        .funding { grid-column: auto; }
+        .funding, .bug-bounty { grid-column: auto; }
         .topline { font-size: 10px; }
       }
       @media (prefers-reduced-motion: reduce) {
@@ -195,6 +196,11 @@
           <p class="discount">NEUKUNDEN-RABATT: -50% auf die erste Bestellung! Nur für neue Kunden.</p>
           <p class="contact-line">WhatsApp: <a href="https://wa.me/4915204402630">+49 1520 4402630</a></p>
           <a class="cta" href="https://wa.me/4915204402630?text=Hallo%2C%20ich%20m%C3%B6chte%20eine%20Anfrage%20stellen." target="_blank" rel="noopener noreferrer">JETZT ANFRAGEN</a>
+        </section>
+        <section class="card bug-bounty" aria-labelledby="bug-bounty-heading">
+          <h2 id="bug-bounty-heading">BUG BOUNTY</h2>
+          <p class="contact-line">HackerOne Username: fr31ends1</p>
+          <p class="contact-line">Profil: <a href="https://hackerone.com/fr31ends1" target="_blank" rel="noopener noreferrer">hackerone.com/fr31ends1</a></p>
         </section>
       </div>
     </main>
