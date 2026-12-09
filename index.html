@@ -62,8 +62,6 @@
         margin-top: 12px;
         color: var(--green-soft);
         font-size: 14px;
-        text-decoration-thickness: 1px;
-        text-underline-offset: 5px;
       }
       main { padding-bottom: 76px; }
       .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
@@ -99,6 +97,38 @@
         color: #d3f8d9;
         font-size: 12px;
       }
+      .service-list, .price-list { margin: 0; padding: 0; list-style: none; }
+      .service-list li, .price-list li {
+        padding: 8px 0;
+        border-bottom: 1px solid var(--line);
+        color: var(--green-soft);
+        font-size: 14px;
+      }
+      .service-list li::before, .price-list li::before { color: var(--green); content: "> "; }
+      .discount {
+        margin-top: 16px !important;
+        padding: 12px;
+        border: 1px solid var(--green);
+        border-radius: 8px;
+        color: var(--green) !important;
+        font-weight: 700;
+      }
+      .contact-line { margin-top: 14px !important; color: var(--green-soft) !important; }
+      .cta {
+        display: inline-block;
+        margin-top: 16px;
+        padding: 10px 16px;
+        border: 1px solid var(--green);
+        border-radius: 8px;
+        background: transparent;
+        color: var(--green);
+        font-size: 13px;
+        font-weight: 700;
+        letter-spacing: .06em;
+        text-decoration: none;
+        transition: background-color .15s ease, color .15s ease;
+      }
+      .cta:hover { background: var(--green); color: var(--bg); }
       footer {
         padding: 22px 0;
         border-top: 1px solid var(--line);
@@ -111,7 +141,10 @@
         .funding { grid-column: auto; }
         .topline { font-size: 10px; }
       }
-      @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        .cta { transition: none; }
+      }
     </style>
   </head>
   <body>
@@ -120,7 +153,7 @@
       <div class="hero wrap">
         <h1>PHANTOM_ROOT</h1>
         <p class="tagline">I DON'T BREAK SYSTEMS. I PROTECT THEM.</p>
-        <a class="domain" href="https://phantom-root.duckdns.org">phantom-root.duckdns.org</a>
+        <span class="domain">phantom-root.duckdns.org</span>
       </div>
     </header>
     <main class="wrap">
@@ -142,6 +175,26 @@
           <h2 id="funding-heading">TRANSPARENCY</h2>
           <p class="funding-label">FUNDING INFORMATION</p>
           <p>No verified details published yet. No confirmed funding information has been provided for publication.</p>
+        </section>
+        <section class="card" aria-labelledby="services-heading">
+          <h2 id="services-heading">WAS ICH MACHE</h2>
+          <ul class="service-list">
+            <li>Website bauen (HTML)</li>
+            <li>Sicherheits-Check für deine Website</li>
+            <li>Transparenz-Seite erstellen</li>
+            <li>Hilfe bei GitHub Pages</li>
+          </ul>
+        </section>
+        <section class="card" aria-labelledby="pricing-heading">
+          <h2 id="pricing-heading">PREISE &amp; NEUKUNDEN-RABATT</h2>
+          <ul class="price-list">
+            <li>Kleine Website: ab 25 €</li>
+            <li>Sicherheits-Check: ab 10 €</li>
+            <li>Transparenz-Seite: ab 15 €</li>
+          </ul>
+          <p class="discount">NEUKUNDEN-RABATT: -50% auf die erste Bestellung! Nur für neue Kunden.</p>
+          <p class="contact-line">WhatsApp: <a href="https://wa.me/4915204402630">+49 1520 4402630</a></p>
+          <a class="cta" href="https://wa.me/4915204402630?text=Hallo%2C%20ich%20m%C3%B6chte%20eine%20Anfrage%20stellen." target="_blank" rel="noopener noreferrer">JETZT ANFRAGEN</a>
         </section>
       </div>
     </main>
