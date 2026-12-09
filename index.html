@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#030704">
+    <meta name="description" content="PHANTOM_ROOT — white hat ethical hacker focused on protecting systems through responsible security work.">
+    <title>PHANTOM_ROOT | White Hat Ethical Hacker</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --green: #00ff41;
+        --green-soft: #a7ffb8;
+        --bg: #030704;
+        --panel: #080e09;
+        --muted: #a2b3a5;
+        --line: #183321;
+        font-family: "Cascadia Code", "Courier New", monospace;
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        min-width: 320px;
+        min-height: 100vh;
+        margin: 0;
+        background: radial-gradient(ellipse at 50% 0, #0b2412 0, transparent 47%), var(--bg);
+        color: var(--green);
+        line-height: 1.65;
+      }
+      a { color: var(--green-soft); }
+      a:focus-visible { outline: 2px solid var(--green); outline-offset: 4px; }
+      .wrap { width: min(940px, calc(100% - 36px)); margin-inline: auto; }
+      .topline {
+        padding: 14px 0;
+        border-bottom: 1px solid var(--line);
+        background: #020503;
+        color: var(--green-soft);
+        font-size: 12px;
+        letter-spacing: .12em;
+        text-align: center;
+      }
+      .hero { padding: clamp(70px, 13vw, 132px) 0 75px; text-align: center; }
+      .hero h1 {
+        margin: 0;
+        color: var(--green);
+        font-size: clamp(40px, 9vw, 82px);
+        font-weight: 800;
+        letter-spacing: .06em;
+        line-height: 1.08;
+        text-shadow: 0 0 8px #00ff41a6, 0 0 28px #00ff4170, 0 0 62px #00ff4133;
+        overflow-wrap: anywhere;
+      }
+      .tagline {
+        margin: 20px 0 8px;
+        color: #e2ffe8;
+        font-size: clamp(15px, 3vw, 21px);
+        font-weight: 700;
+        letter-spacing: .08em;
+      }
+      .domain {
+        display: inline-block;
+        margin-top: 12px;
+        color: var(--green-soft);
+        font-size: 14px;
+        text-decoration-thickness: 1px;
+        text-underline-offset: 5px;
+      }
+      main { padding-bottom: 76px; }
+      .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+      .card {
+        padding: clamp(22px, 4vw, 30px);
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        background: linear-gradient(145deg, #0a110b, var(--panel));
+        box-shadow: 0 16px 50px #0008;
+      }
+      .card h2 {
+        margin: 0 0 14px;
+        color: #f0fff2;
+        font-size: 16px;
+        letter-spacing: .1em;
+      }
+      .card h2::before { color: var(--green); content: "> "; }
+      .card p { margin: 0; color: var(--muted); font-size: 14px; }
+      .funding { grid-column: 1 / -1; border-color: #215332; }
+      .funding-label {
+        margin-bottom: 10px !important;
+        color: var(--green-soft) !important;
+        font-size: 12px !important;
+        font-weight: 700;
+        letter-spacing: .08em;
+      }
+      .skills { display: flex; flex-wrap: wrap; gap: 9px; margin: 0; padding: 0; list-style: none; }
+      .skills li {
+        padding: 7px 11px;
+        border: 1px solid #20412a;
+        border-radius: 999px;
+        background: #09140b;
+        color: #d3f8d9;
+        font-size: 12px;
+      }
+      footer {
+        padding: 22px 0;
+        border-top: 1px solid var(--line);
+        color: #809183;
+        font-size: 12px;
+        text-align: center;
+      }
+      @media (max-width: 640px) {
+        .cards { grid-template-columns: 1fr; }
+        .funding { grid-column: auto; }
+        .topline { font-size: 10px; }
+      }
+      @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="topline">&gt; WHITE HAT // ETHICAL HACKER</div>
+      <div class="hero wrap">
+        <h1>PHANTOM_ROOT</h1>
+        <p class="tagline">I DON'T BREAK SYSTEMS. I PROTECT THEM.</p>
+        <a class="domain" href="https://phantom-root.duckdns.org">phantom-root.duckdns.org</a>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="cards">
+        <section class="card" aria-labelledby="who-heading">
+          <h2 id="who-heading">WHO AM I?</h2>
+          <p>I am PHANTOM_ROOT. I find weaknesses before the bad guys do.</p>
+        </section>
+        <section class="card" aria-labelledby="skills-heading">
+          <h2 id="skills-heading">SKILLS</h2>
+          <ul class="skills">
+            <li>HTML</li>
+            <li>Transparency Pages</li>
+            <li>Game Building</li>
+            <li>Blind Typing</li>
+          </ul>
+        </section>
+        <section class="card funding" aria-labelledby="funding-heading">
+          <h2 id="funding-heading">TRANSPARENCY</h2>
+          <p class="funding-label">FUNDING INFORMATION</p>
+          <p>No verified details published yet. No confirmed funding information has been provided for publication.</p>
+        </section>
+      </div>
+    </main>
+    <footer>
+      <div class="wrap">PHANTOM_ROOT · phantom-root.duckdns.org</div>
+    </footer>
+  </body>
+</html>
